@@ -1,0 +1,127 @@
+body {
+  font-family: 'Arial', sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: #f5f5f5;
+  color: #333;
+}
+
+.container {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+h1 {
+  text-align: center;
+  color: #2c3e50;
+}
+
+.search-box {
+  display: flex;
+  justify-content: center;
+  margin: 20px 0;
+}
+
+#cityInput {
+  padding: 10px;
+  width: 300px;
+  border: 1px solid #ddd;
+  border-radius: 4px 0 0 4px;
+  font-size: 16px;
+}
+
+#searchBtn {
+  padding: 10px 20px;
+  background-color: #3498db;
+  color: white;
+  border: none;
+  border-radius: 0 4px 4px 0;
+  cursor: pointer;
+  font-size: 16px;
+  transition: background-color 0.3s;
+}
+
+#searchBtn:hover {
+  background-color: #2980b9;
+}
+
+.data-container {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.weather-card, .pollution-card {
+  background-color: white;
+  border-radius: 8px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+  padding: 20px;
+  flex: 1 1 45%;
+  min-width: 300px;
+}
+
+h2 {
+  border-bottom: 1px solid #eee;
+  padding-bottom: 10px;
+  color: #3498db;
+  margin-top: 0;
+}
+
+.weather-icon {
+  width: 50px;
+  height: 50px;
+  vertical-align: middle;
+  margin-left: 10px;
+}
+
+.data-item {
+  margin: 15px 0;
+  font-size: 16px;
+}
+
+.loading-message {
+  color: #7f8c8d;
+  font-style: italic;
+}
+
+.error-message {
+  color: #e74c3c;
+  font-weight: bold;
+}
+
+.error-help {
+  color: #7f8c8d;
+  font-size: 0.9em;
+  margin-top: 5px;
+}
+
+.aqi-indicator {
+  display: inline-block;
+  padding: 5px 10px;
+  border-radius: 4px;
+  color: white;
+  font-weight: bold;
+}
+
+.aqi-good { background-color: #2ecc71; }
+.aqi-fair { background-color: #f1c40f; }
+.aqi-moderate { background-color: #e67e22; }
+.aqi-poor { background-color: #e74c3c; }
+.aqi-very-poor { background-color: #9b59b6; }
+.aqi-unknown { background-color: #95a5a6; }
+
+@media (max-width: 768px) {
+  .container {
+    padding: 15px;
+  }
+  
+  .weather-card, .pollution-card {
+    flex: 1 1 100%;
+  }
+  
+  #cityInput {
+    width: 200px;
+  }
+}
